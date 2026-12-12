@@ -21,7 +21,10 @@
         currentIndent = initialIndent;
         dragID = e.dragEl.dataset["id"];
       },
-      dragOver(e: any) {
+      dragOver(
+        this: { options: { indentWidth: number; onIndentChange: (id: string | null, index: number, indent: number, width: number) => void } },
+        e: any
+      ) {
         const x = e.originalEvent.x - initialX;
         const indentDiff = Math.trunc(x / this.options.indentWidth);
         const newIndent = Math.max(initialIndent + indentDiff, 0);

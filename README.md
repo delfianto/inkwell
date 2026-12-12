@@ -161,7 +161,7 @@ The `Codex/Timeline/` directory is available for reference notes. The current Ti
 | Runtime / package manager | Bun, pinned in `.tool-versions` |
 | Build / lint / format / test | Vite+ through the scripts in `package.json` |
 | UI framework | Svelte 5 (runes mode) |
-| Type-checking | TypeScript 6, using `tsc --noEmit` and `svelte-check` |
+| Type-checking | TypeScript 7 (native), using `tsc --runExternalCode` and `svelte-check` |
 
 `vite` is aliased to `@voidzero-dev/vite-plus-core`. The test suite imports from `vite-plus/test` and runs with `vp test run`.
 
